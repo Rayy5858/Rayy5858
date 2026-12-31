@@ -5,20 +5,16 @@
 
 Namaku Rasyid, tapi panggil saja Ray. Aku suka membuat website yang bermanfaat dan bisa langsung dipakai orang lain.
 
-## RayyFrame
+<img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/bahasa.svg" alt="Bahasa dan alat yang sedang kupelajari: HTML, CSS, JavaScript, Node.js, PHP, Python, dan MySQL." width="100%">
 
-<a href="https://github.com/Rayy5858/rayyframe"><img src="https://raw.githubusercontent.com/Rayy5858/rayyframe/main/docs/gambar/beranda.jpg" alt="Halaman depan RayyFrame dengan tiga contoh bingkai foto" width="100%"></a>
+### Yang sudah kubuat
 
-Photobox online gratis untuk acara. Kamu mendesain bingkainya di browser dan membagikan satu link, lalu tamu berfoto dari HP masing-masing. Tanpa akun dan tanpa watermark.
+<a href="https://github.com/Rayy5858/rayyframe"><img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/kartu-rayyframe.svg" alt="RayyFrame: photobox online gratis untuk acara, tanpa akun dan tanpa watermark." width="100%"></a>
 
-[Lihat kode RayyFrame](https://github.com/Rayy5858/rayyframe)
+<a href="https://github.com/Rayy5858/template-kenalan"><img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/kartu-kenalan.svg" alt="template-kenalan: template website perkenalan untuk kelas, komunitas, atau tim." width="100%"></a>
 
-## Proyek lain
+<a href="https://github.com/Rayy5858/AeroNusaID-Website"><img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/kartu-aeronusa.svg" alt="AeroNusa ID: pemantau udara dan cuaca Kalimantan, masih dikembangkan." width="100%"></a>
 
-- **[template-kenalan](https://github.com/Rayy5858/template-kenalan)**: template website perkenalan untuk kelas, komunitas, atau tim. Cukup edit dua file teks.
-- **[AeroNusa ID](https://github.com/Rayy5858/AeroNusaID-Website)**: pemantau kualitas udara dan cuaca Kalimantan. Masih dikembangkan.
-- **[Website Ulang Tahun](https://github.com/Rayy5858/Website-Ulang-Tahun)**: website ucapan ulang tahun untuk pasangan.
+<a href="https://github.com/Rayy5858/Website-Ulang-Tahun"><img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/kartu-ulang-tahun.svg" alt="Website Ulang Tahun: hitung mundur dan ucapan untuk ulang tahun pasangan." width="100%"></a>
 
-## Sedang kupelajari
-
-`HTML` `CSS` `JavaScript` `Node.js` `PHP` `Python` `MySQL`
+<img src="https://raw.githubusercontent.com/Rayy5858/Rayy5858/main/gambar/penutup.svg" alt="Makasih sudah mampir!" width="100%">
